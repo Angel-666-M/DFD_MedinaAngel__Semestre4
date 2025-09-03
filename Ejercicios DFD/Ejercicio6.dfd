@@ -1,0 +1,69 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+1
+a
+1
+4
+1
+b
+1
+3
+9
+resultado
+1
+0
+4
+1
+134
+'En una receta, por cada 4 tazas de agua, se usan 3 tazas de arroz. ¿Cuántas tazas de arroz se necesitan si se usan 12 tazas de agua?'
+6
+1
+9
+resultado
+3
+4-3
+4
+1
+67
+'por cada 4 tazas de agua se hecha',resultado,'taza menos de arroz'
+4
+1
+71
+'en grupos de 4 tazas de agua,¿cuantos grupos hay en 12 tazas de agua?'
+6
+1
+10
+respuesta2
+5
+a+a+a
+4
+1
+60
+'3 grupos de 4 tazas de agua son',respuesta2,'tazas de agua'
+6
+1
+10
+respuesta3
+1
+3
+4
+1
+39
+'¿cuantas tazas de arroz se necesita ?'
+6
+1
+10
+respuesta4
+21
+respuesta2-respuesta3
+4
+1
+52
+'las tazas de arroz que se necesitan son',respuesta4
+1

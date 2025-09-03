@@ -1,0 +1,73 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+1
+a
+4
+1200
+1
+b
+3
+100
+10
+resultado1
+1
+0
+4
+1
+104
+'El sueldo mensual de Ana es de $1,200. Si le aumentan el sueldo en un 10%, ¿cuál será su nuevo sueldo?'
+4
+1
+32
+'¿cual es 1% del sueldo de ana?'
+6
+1
+9
+resultado
+3
+a/b
+4
+1
+43
+'el 1% del sueldo de ana es de $',resultado
+4
+1
+37
+'¿cual es el 10% del sueldo de ana ?'
+6
+1
+1
+c
+2
+10
+6
+1
+10
+resultado2
+11
+resultado*c
+4
+1
+45
+'el 10% del sueldo de ana es de $',resultado2
+4
+1
+50
+'¿cual seria el sueldo de ana con el 10% añadido?'
+6
+1
+10
+resultado3
+12
+a+resultado2
+4
+1
+40
+'el nuevo sueldo de ana es $',resultado3
+1

@@ -1,0 +1,81 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+1
+a
+1
+0
+1
+b
+1
+0
+10
+resultado1
+1
+0
+4
+1
+102
+'Si un articulo cuesta $80 y su precio se aumenta en un 25%, ¿cuál será el nuevo precio del articulo?'
+6
+3
+1
+a
+2
+80
+1
+b
+3
+100
+10
+resultado1
+1
+0
+6
+1
+10
+resultado1
+3
+a/b
+4
+1
+44
+'el equivalente a 1% de $80 es $',resultado1
+4
+1
+30
+'¿ cual es el valor del 25% ?'
+6
+2
+1
+c
+2
+25
+10
+resultado2
+12
+resultado1*c
+4
+1
+39
+'el 25% de $80 equivale a $',resultado2
+4
+1
+41
+'¿cualm es el nuevo precio del articulo?'
+6
+1
+10
+resultado3
+12
+a+resultado2
+4
+1
+46
+'el nuevo precio del articulo es $',resultado3
+1
